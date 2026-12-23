@@ -3,7 +3,6 @@ import {
     ShieldCheck,
     Wrench,
     FileText,
-    Settings,
     Users,
     Target,
     Award,
@@ -11,11 +10,6 @@ import {
     CheckCircle2,
     CircleDot,
 } from "lucide-react";
-
-// All content below is taken from the supplied SM Metal Impex Quality Policy text
-// and the old website's Quality / Technical / Inspection lines.
-// No statistics, certifications, awards, company history or business claims
-// have been invented.
 
 const productLines = [
     "IBR Pipe Fittings",
@@ -69,23 +63,43 @@ export default function WhyChooseUs() {
     return (
         <section
             id="why-choose-us"
-            className="w-full bg-white py-16 sm:py-20 lg:py-24"
+            className="relative w-full overflow-hidden bg-brand-red py-16 sm:py-20 lg:py-24"
         >
-            <div className="mx-auto w-full max-w-[1500px] px-5 sm:px-8 lg:px-10">
+            {/* Soft radial highlights */}
+            <span
+                aria-hidden="true"
+                className="pointer-events-none absolute -left-32 -top-32 h-[420px] w-[420px] rounded-full bg-white/10 blur-3xl"
+            />
+            <span
+                aria-hidden="true"
+                className="pointer-events-none absolute -bottom-40 right-1/4 h-[520px] w-[520px] rounded-full bg-black/10 blur-3xl"
+            />
+
+            {/* Diagonal lines pattern */}
+            <span
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 opacity-[0.06]"
+                style={{
+                    backgroundImage:
+                        "repeating-linear-gradient(45deg, #ffffff 0 1px, transparent 1px 22px)",
+                }}
+            />
+
+            <div className="relative mx-auto w-full max-w-[1500px] px-5 sm:px-8 lg:px-10">
 
                 {/* ================= HEADER ================= */}
                 <div className="mb-12 flex flex-col gap-6 lg:mb-14 lg:flex-row lg:items-end lg:justify-between">
                     <div className="max-w-2xl">
-                        <span className="inline-flex items-center gap-2.5 text-xs font-bold uppercase tracking-[0.2em] text-brand-red">
-                            <span className="block h-[2px] w-7 bg-brand-red" />
+                        <span className="inline-flex items-center gap-2.5 text-xs font-bold uppercase tracking-[0.2em] text-white/90">
+                            <span className="block h-[2px] w-7 bg-white" />
                             Why Choose Us
                         </span>
-                        <h2 className="mt-4 font-display text-3xl font-extrabold leading-[1.1] tracking-tight text-brand-dark sm:text-4xl lg:text-5xl">
-                            Built on Quality.
-                            <span className="text-brand-red"> Driven by Consistency.</span>
+                        <h2 className="mt-4 font-display text-3xl font-extrabold leading-[1.1] tracking-tight text-white sm:text-4xl lg:text-5xl">
+                            <span className="text-black"> Built on Quality.</span>
+                            <span className="text-white/80"> Driven by Consistency.</span>
                         </h2>
                     </div>
-                    <p className="max-w-md text-base leading-relaxed text-brand-dark/65 sm:text-lg">
+                    <p className="max-w-md text-base leading-relaxed text-white/85 sm:text-lg">
                         Our key directive is complete customer satisfaction. We provide our
                         customers with products and services that conform to all requirements.
                     </p>
@@ -94,65 +108,64 @@ export default function WhyChooseUs() {
                 {/* ================= BODY — ASYMMETRICAL 7 / 5 ================= */}
                 <div className="grid gap-6 lg:grid-cols-12 lg:gap-7">
 
-                    {/* ---------- Left (7/12): Self-Sufficient Manufacturer ---------- */}
-                    <div className="group relative overflow-hidden rounded-2xl border border-black/5 bg-brand-light p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-lg sm:p-10 lg:col-span-7">
-                        {/* Red vertical accent bar */}
-                        <span className="absolute left-0 top-0 h-full w-1 bg-brand-red transition-all duration-500 group-hover:w-1.5" />
+                    {/* ---------- Left (7/12): Self-Sufficient Manufacturer (DARK) ---------- */}
+                    <div className="group relative overflow-hidden rounded-2xl bg-brand-dark p-6 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl sm:p-10 lg:col-span-7">
+                        <span className="absolute left-0 top-0 h-full w-1 bg-white/70 transition-all duration-500 group-hover:w-1.5" />
+                        <span className="absolute right-0 top-0 h-24 w-24 translate-x-8 -translate-y-8 rounded-full bg-brand-red/40" />
 
-                        <div className="flex items-start gap-4">
-                            <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-brand-red text-white shadow-md shadow-brand-red/20">
-                                <Factory className="h-6 w-6" />
-                            </span>
-                            <div>
-                                <h3 className="font-display text-2xl font-extrabold tracking-tight text-brand-dark sm:text-3xl">
-                                    Self-Sufficient Manufacturer
-                                </h3>
-                                <p className="mt-2 text-xs font-bold uppercase tracking-[0.16em] text-brand-red">
-                                    In-House Quality Assessment
-                                </p>
+                        <div className="relative">
+                            <div className="flex items-start gap-4">
+                                <span className="flex h-12 w-12 shrink-0 items-center justify-center rounded-lg bg-brand-red text-white shadow-md">
+                                    <Factory className="h-6 w-6" />
+                                </span>
+                                <div>
+                                    <h3 className="font-display text-2xl font-extrabold tracking-tight text-white sm:text-3xl">
+                                        Self-Sufficient Manufacturer
+                                    </h3>
+                                    <p className="mt-2 text-xs font-bold uppercase tracking-[0.16em] text-brand-red">
+                                        In-House Quality Assessment
+                                    </p>
+                                </div>
                             </div>
-                        </div>
 
-                        <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-brand-dark/70 sm:text-base">
-                            We are an Authorised Manufacturer of IBR Pipe Fittings, Socket-weld
-                            Fittings, Buttweld Fittings and IBR Flanges. Our in-house assessment
-                            experts measure the quality of our work throughout the manufacturing
-                            process — plus final product testing.
-                        </p>
-                        <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-brand-dark/70 sm:text-base">
-                            Our experience, testing results and client feedback are used to support
-                            the continuous improvement of products and manufacturing systems. With
-                            our expertise in specialised consulting, clients receive support from the
-                            plan stage to well past completion of tasks.
-                        </p>
-
-                        {/* Product lines chips */}
-                        <div className="mt-7">
-                            <p className="text-xs font-bold uppercase tracking-[0.18em] text-brand-dark/50">
-                                Authorised Manufacturing Lines
+                            <p className="mt-5 max-w-2xl text-[15px] leading-relaxed text-white/80 sm:text-base">
+                                We are an Authorised Manufacturer of IBR Pipe Fittings, Socket-weld
+                                Fittings, Buttweld Fittings and IBR Flanges. Our in-house assessment
+                                experts measure the quality of our work throughout the manufacturing
+                                process — plus final product testing.
                             </p>
-                            <div className="mt-3 grid gap-3 sm:grid-cols-2">
-                                {productLines.map((line) => (
-                                    <div
-                                        key={line}
-                                        className="flex items-center gap-2.5 rounded-lg border border-black/5 bg-white px-4 py-3 shadow-sm"
-                                    >
-                                        <CheckCircle2 className="h-4 w-4 shrink-0 text-brand-red" />
-                                        <span className="text-sm font-bold text-brand-dark">{line}</span>
-                                    </div>
-                                ))}
+                            <p className="mt-4 max-w-2xl text-[15px] leading-relaxed text-white/80 sm:text-base">
+                                Our experience, testing results and client feedback are used to support
+                                the continuous improvement of products and manufacturing systems. With
+                                our expertise in specialised consulting, clients receive support from the
+                                plan stage to well past completion of tasks.
+                            </p>
+
+                            {/* Product lines chips */}
+                            <div className="mt-7">
+                                <p className="text-xs font-bold uppercase tracking-[0.18em] text-white/50">
+                                    Authorised Manufacturing Lines
+                                </p>
+                                <div className="mt-3 grid gap-3 sm:grid-cols-2">
+                                    {productLines.map((line) => (
+                                        <div
+                                            key={line}
+                                            className="flex items-center gap-2.5 rounded-lg border border-white/10 bg-white/5 px-4 py-3"
+                                        >
+                                            <CheckCircle2 className="h-4 w-4 shrink-0 text-brand-red" />
+                                            <span className="text-sm font-bold text-white">{line}</span>
+                                        </div>
+                                    ))}
+                                </div>
                             </div>
                         </div>
                     </div>
 
-                    {/* ---------- Right (5/12): Quality with Consistency (DARK) ---------- */}
-                    <div className="relative overflow-hidden rounded-2xl bg-brand-dark p-6 sm:p-8 lg:col-span-5">
-                        {/* subtle red corner accent */}
-                        <span className="absolute right-0 top-0 h-24 w-24 translate-x-8 -translate-y-8 rounded-full bg-brand-red/20" />
-
+                    {/* ---------- Right (5/12): Quality with Consistency (GLASS on red) ---------- */}
+                    <div className="relative overflow-hidden rounded-2xl border border-white/25 bg-white/10 p-6 backdrop-blur-sm sm:p-8 lg:col-span-5">
                         <div className="relative">
                             <div className="flex items-center gap-3">
-                                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-brand-red text-white">
+                                <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-white text-brand-red">
                                     <ShieldCheck className="h-5 w-5" />
                                 </span>
                                 <h3 className="font-display text-xl font-extrabold tracking-tight text-white sm:text-2xl">
@@ -160,7 +173,7 @@ export default function WhyChooseUs() {
                                 </h3>
                             </div>
 
-                            <p className="mt-4 text-sm leading-relaxed text-white/70">
+                            <p className="mt-4 text-sm leading-relaxed text-white/85">
                                 A complete range of in-house equipment is kept for monitoring quality
                                 control — including:
                             </p>
@@ -168,16 +181,16 @@ export default function WhyChooseUs() {
                             <ul className="mt-4 space-y-2.5">
                                 {testingEquipment.map((item) => (
                                     <li key={item} className="flex items-start gap-2.5">
-                                        <CircleDot className="mt-0.5 h-4 w-4 shrink-0 text-brand-red" />
-                                        <span className="text-sm font-medium leading-snug text-white/90">
+                                        <CircleDot className="mt-0.5 h-4 w-4 shrink-0 text-white" />
+                                        <span className="text-sm font-medium leading-snug text-white/95">
                                             {item}
                                         </span>
                                     </li>
                                 ))}
                             </ul>
 
-                            <div className="mt-6 border-t border-white/10 pt-5">
-                                <p className="text-sm italic leading-relaxed text-white/70">
+                            <div className="mt-6 border-t border-white/15 pt-5">
+                                <p className="text-sm italic leading-relaxed text-white/85">
                                     &ldquo;Quality is a full circle — no start, no end to our commitment
                                     to quality, and to setting new benchmarks.&rdquo;
                                 </p>
@@ -189,18 +202,18 @@ export default function WhyChooseUs() {
                 {/* ================= SERVICE + VISION ROW ================= */}
                 <div className="mt-6 grid gap-6 lg:grid-cols-12 lg:gap-7">
 
-                    {/* ---------- Left (5/12): Excellence in Service ---------- */}
-                    <div className="rounded-2xl border border-black/5 bg-brand-light p-6 sm:p-8 lg:col-span-5">
+                    {/* ---------- Left (5/12): Excellence in Service (GLASS) ---------- */}
+                    <div className="rounded-2xl border border-white/25 bg-white/10 p-6 backdrop-blur-sm sm:p-8 lg:col-span-5">
                         <div className="flex items-center gap-3">
-                            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-brand-red text-white">
+                            <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-white text-brand-red">
                                 <Wrench className="h-5 w-5" />
                             </span>
-                            <h3 className="font-display text-xl font-extrabold tracking-tight text-brand-dark sm:text-2xl">
+                            <h3 className="font-display text-xl font-extrabold tracking-tight text-white sm:text-2xl">
                                 Excellence in Service
                             </h3>
                         </div>
 
-                        <p className="mt-4 text-[15px] leading-relaxed text-brand-dark/70">
+                        <p className="mt-4 text-[15px] leading-relaxed text-white/85">
                             Timely, remarkable and proficient after-sales service — with complete
                             sets of services for tasks delivered in time, and support from a skilled
                             workforce.
@@ -210,23 +223,23 @@ export default function WhyChooseUs() {
                             {services.map((s) => (
                                 <li
                                     key={s}
-                                    className="flex items-center gap-2.5 rounded-lg bg-white px-3.5 py-2.5 shadow-sm"
+                                    className="flex items-center gap-2.5 rounded-lg bg-white/10 px-3.5 py-2.5"
                                 >
-                                    <FileText className="h-4 w-4 shrink-0 text-brand-red" />
-                                    <span className="text-sm font-semibold text-brand-dark">{s}</span>
+                                    <FileText className="h-4 w-4 shrink-0 text-white" />
+                                    <span className="text-sm font-semibold text-white">{s}</span>
                                 </li>
                             ))}
                         </ul>
 
-                        <p className="mt-5 text-sm leading-relaxed text-brand-dark/60">
+                        <p className="mt-5 text-sm leading-relaxed text-white/75">
                             Our skilled workforce also provides quality follow-up of sold items,
                             site unloading and assessment, installation guidance, troubleshooting
                             and specialised training.
                         </p>
                     </div>
 
-                    {/* ---------- Right (7/12): Vision — numbered editorial list ---------- */}
-                    <div className="rounded-2xl border border-black/5 bg-white p-6 shadow-sm sm:p-8 lg:col-span-7">
+                    {/* ---------- Right (7/12): Commitment — numbered list (WHITE card on red) ---------- */}
+                    <div className="rounded-2xl bg-white p-6 shadow-xl sm:p-8 lg:col-span-7">
                         <div className="flex items-center gap-3">
                             <span className="flex h-11 w-11 shrink-0 items-center justify-center rounded-lg bg-brand-red text-white">
                                 <Target className="h-5 w-5" />
@@ -267,20 +280,20 @@ export default function WhyChooseUs() {
                 </div>
 
                 {/* ================= CLOSING STANDARDS STRIP ================= */}
-                <div className="mt-6 flex flex-col items-start gap-3 rounded-xl border-l-4 border-brand-red bg-brand-light px-5 py-5 sm:flex-row sm:items-center sm:justify-between sm:px-8">
+                <div className="mt-6 flex flex-col items-start gap-3 rounded-xl border-l-4 border-white bg-white/10 px-5 py-5 backdrop-blur-sm sm:flex-row sm:items-center sm:justify-between sm:px-8">
                     <div className="flex items-start gap-3">
-                        <Award className="mt-0.5 h-5 w-5 shrink-0 text-brand-red" />
+                        <Award className="mt-0.5 h-5 w-5 shrink-0 text-white" />
                         <div>
-                            <p className="text-sm font-bold uppercase tracking-[0.14em] text-brand-dark">
+                            <p className="text-sm font-bold uppercase tracking-[0.14em] text-white">
                                 Standards &amp; Inspection
                             </p>
-                            <p className="mt-1 text-sm leading-relaxed text-brand-dark/70">
+                            <p className="mt-1 text-sm leading-relaxed text-white/85">
                                 We manufacture according to I.S, AGMA, DIN Standards and IPPS — with
                                 third-party inspection available.
                             </p>
                         </div>
                     </div>
-                    <Handshake className="hidden h-7 w-7 shrink-0 text-brand-red sm:block" />
+                    <Handshake className="hidden h-7 w-7 shrink-0 text-white sm:block" />
                 </div>
 
             </div>

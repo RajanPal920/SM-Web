@@ -98,7 +98,7 @@ export default function Hero() {
                         src={slide.image}
                         alt={slide.title.replace("\n", " ")}
                         loading={i === 0 ? "eager" : "lazy"}
-                        fetchpriority={i === 0 ? "high" : "low"}
+                        fetchPriority={i === 0 ? "high" : "low"}
                         className={`h-full w-full object-cover object-center ${i === index ? "animate-kenburns" : ""
                             }`}
                     />
@@ -166,8 +166,8 @@ export default function Hero() {
                                 aria-label={`Go to slide ${i + 1}`}
                                 onClick={() => handleManual(() => goTo(i))}
                                 className={`h-1.5 rounded-full transition-all duration-300 ${i === index
-                                        ? "w-9 bg-brand-red"
-                                        : "w-3 bg-white/50 hover:bg-white/80"
+                                    ? "w-9 bg-brand-red"
+                                    : "w-3 bg-white/50 hover:bg-white/80"
                                     }`}
                             />
                         ))}
