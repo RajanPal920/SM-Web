@@ -10,7 +10,6 @@ export default function Contact() {
             <ContactHero />
             <ContactInformation />
             <ContactMap />
-
             <ContactForm />
             <CTA />
         </>
