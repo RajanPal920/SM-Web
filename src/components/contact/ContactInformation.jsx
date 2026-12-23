@@ -288,7 +288,7 @@ export default function ContactInformation() {
                                 href={website.url}
                                 target="_blank"
                                 rel="noopener noreferrer"
-                                className="group mt-5 inline-flex items-center gap-2 text-base font-bold text-brand-red no-underline transition-colors hover:text-white"
+                                className="group mt-5 inline-flex items-center gap-2 text-base font-bold text-white no-underline transition-colors hover:text-white"
                             >
                                 {website.label}
                                 <ArrowUpRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />

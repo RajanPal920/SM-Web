@@ -25,7 +25,7 @@ export default function Navbar() {
     return (
         <>
             <header className="sticky top-0 z-50 w-full border-b border-black/5 bg-white/95 backdrop-blur-md">
-                <nav className="mx-auto flex h-36 w-full max-w-[1500px] items-center justify-between gap-4 px-4 sm:px-6 lg:px-10">
+                <nav className="mx-auto flex h-30 w-full max-w-[1500px] items-center justify-between gap-4 px-4 sm:px-6 lg:px-10">
 
                     {/* Logo + vertical red divider */}
                     <div className="flex items-center gap-5">
@@ -159,10 +159,13 @@ export default function Navbar() {
                         <Link
                             to="/contact"
                             onClick={closeMenu}
-                            className="flex w-full items-center justify-center gap-2 rounded-full bg-[#C41620] px-6 py-4 text-base font-bold text-white no-underline transition-all duration-300 hover:bg-[#a5121a]"
+                            className="group relative flex w-full items-center justify-center gap-2.5 overflow-hidden rounded-full bg-[#C41620] px-6 py-4 text-base font-extrabold tracking-wide text-white no-underline shadow-lg shadow-[#C41620]/25 transition-all duration-300 hover:bg-[#a5121a] hover:shadow-[#C41620]/40 active:scale-[0.97]"
                         >
-                            Get a Quote
-                            <ArrowRight className="h-5 w-5" />
+                            {/* Shine effect */}
+                            <span className="absolute inset-0 -translate-x-full bg-gradient-to-r from-transparent via-white/25 to-transparent transition-transform duration-700 group-hover:translate-x-full" />
+
+                            <span className="relative z-10">Get a Quote</span>
+                            <ArrowRight className="relative z-10 h-5 w-5 transition-transform duration-300 group-hover:translate-x-1" />
                         </Link>
                     </div>
                 </aside>
