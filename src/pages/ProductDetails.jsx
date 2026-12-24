@@ -114,7 +114,7 @@ export default function ProductDetails() {
                                     }}
                                     className="h-[300px] w-full object-cover sm:h-[400px] lg:h-[480px]"
                                 />
-                                <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/40 via-transparent to-transparent" />
+
                             </div>
                         </div>
                     </div>

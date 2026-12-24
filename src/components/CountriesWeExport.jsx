@@ -1,7 +1,4 @@
 // SM Metal Impex — Countries We Export To
-// 30 countries, India excluded. Flag files are real SVGs from flagcdn.com
-// stored locally in public/images/flags/. Nothing invented.
-
 const countries = [
     { name: "United States", code: "US", iso: "us", flag: "/images/flags/us.svg" },
     { name: "United Kingdom", code: "GB", iso: "gb", flag: "/images/flags/gb.svg" },

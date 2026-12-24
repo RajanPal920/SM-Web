@@ -30,7 +30,7 @@ export default function FloatingContactButtons() {
             <a
                 href={CALL_URL}
                 aria-label="Call SM Metal Impex at +91 8080801271"
-                className="group flex h-14 w-14 items-center justify-center rounded-full bg-brand-red text-white shadow-lg shadow-black/25 transition-all duration-300 hover:scale-110 hover:bg-[#a5121a] hover:shadow-xl focus:outline-none focus-visible:ring-4 focus-visible:ring-brand-red/40 motion-reduce:transition-none motion-reduce:hover:scale-100"
+                className="group flex h-14 w-14 items-center justify-center rounded-full bg-blue-600 text-white shadow-lg shadow-black/25 transition-all duration-300 hover:scale-110 hover:bg-[#a5121a] hover:shadow-xl focus:outline-none focus-visible:ring-4 focus-visible:ring-brand-red/40 motion-reduce:transition-none motion-reduce:hover:scale-100"
             >
                 <Phone className="h-6 w-6 transition-transform duration-300 group-hover:rotate-12" />
             </a>

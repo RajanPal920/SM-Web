@@ -104,12 +104,12 @@ export default function CertificatesHero() {
                                             </p>
                                         </div>
                                     </div>
-                                    <div className="mt-4 space-y-2">
-                                        <span className="block h-1.5 w-full rounded bg-white/10" />
-                                        <span className="block h-1.5 w-4/5 rounded bg-white/10" />
-                                        <span className="block h-1.5 w-3/5 rounded bg-white/10" />
-                                        <span className="block h-1.5 w-full rounded bg-white/10" />
-                                        <span className="block h-1.5 w-2/3 rounded bg-white/10" />
+                                    <div className="mt-3 overflow-hidden rounded-lg border border-white/15 bg-white">
+                                        <img
+                                            src="/images/certificates/udyam-preview.jpg"
+                                            alt="SM Metal Impex Udyam Registration Certificate"
+                                            className="h-32 w-full object-cover object-top"
+                                        />
                                     </div>
                                     <div className="mt-5 flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-brand-red">
                                         <FileText className="h-3.5 w-3.5" />
@@ -130,12 +130,12 @@ export default function CertificatesHero() {
                                             <p className="text-sm font-bold text-white">ISO 9001</p>
                                         </div>
                                     </div>
-                                    <div className="mt-4 space-y-2">
-                                        <span className="block h-1.5 w-full rounded bg-white/15" />
-                                        <span className="block h-1.5 w-5/6 rounded bg-white/15" />
-                                        <span className="block h-1.5 w-3/4 rounded bg-white/15" />
-                                        <span className="block h-1.5 w-full rounded bg-white/15" />
-                                        <span className="block h-1.5 w-1/2 rounded bg-white/15" />
+                                    <div className="mt-3 overflow-hidden rounded-lg border border-white/15 bg-white">
+                                        <img
+                                            src="/images/certificates/iso-9001-preview.jpg"
+                                            alt="SM Metal Impex ISO 9001 Certificate"
+                                            className="h-32 w-full object-cover object-top"
+                                        />
                                     </div>
                                     <div className="mt-5 flex items-center gap-2 text-[11px] font-bold uppercase tracking-wider text-brand-red">
                                         <FileText className="h-3.5 w-3.5" />

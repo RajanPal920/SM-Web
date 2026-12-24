@@ -45,7 +45,7 @@ export default function MaterialsHero() {
 
                         <div className="relative overflow-hidden rounded-2xl shadow-2xl">
                             <img
-                                src="/images/materials/materials-hero.jpg"
+                                src="/images/materials/material-hero.jpg"
                                 alt="SM Metal Impex — industrial metals and materials"
                                 loading="eager"
                                 onError={(e) => {
@@ -53,7 +53,7 @@ export default function MaterialsHero() {
                                 }}
                                 className="h-[340px] w-full object-cover sm:h-[440px] lg:h-[500px]"
                             />
-                            <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/50 via-transparent to-transparent" />
+
 
                             {/* Floating badge */}
                             <div className="absolute bottom-5 left-5 flex items-center gap-3 rounded-xl bg-white/95 px-4 py-3 shadow-lg backdrop-blur-sm">

@@ -48,7 +48,7 @@ export default function AboutHero() {
                                 loading="eager"
                                 className="h-[340px] w-full object-cover sm:h-[440px] lg:h-[480px]"
                             />
-                            <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/50 via-transparent to-transparent" />
+
 
                             {/* Floating badge */}
                             <div className="absolute bottom-5 left-5 flex items-center gap-3 rounded-xl bg-white/95 px-4 py-3 shadow-lg backdrop-blur-sm">

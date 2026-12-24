@@ -46,8 +46,8 @@ export default function Marquee() {
             <div className="pointer-events-none absolute inset-y-0 left-0 z-10 w-12 bg-gradient-to-r from-brand-red to-transparent sm:w-24" />
             <div className="pointer-events-none absolute inset-y-0 right-0 z-10 w-12 bg-gradient-to-l from-brand-red to-transparent sm:w-24" />
 
-            {/* Track: pauses on hover, respects reduced motion */}
-            <div className="group flex w-max animate-marquee hover:[animation-play-state:paused] motion-reduce:animate-none">
+            {/* Track: moves left-to-right, pauses on hover */}
+            <div className="animate-marquee-ltr">
                 {items.map((item, i) => (
                     <MarqueeItem key={`${item}-${i}`} text={item} />
                 ))}

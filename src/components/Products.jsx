@@ -36,12 +36,12 @@ function ProductCard({ product }) {
                     {product.shortDescription}
                 </p>
 
-                {/* View Details → dynamic product detail route */}
+                {/* View Details → dynamic product-material selection route */}
                 <Link
                     to={`/products/${product.slug}`}
                     className="mt-5 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-brand-red no-underline transition-all duration-300 hover:gap-3"
                 >
-                    View Details
+                    Explore Materials
                     <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
                 </Link>
             </div>

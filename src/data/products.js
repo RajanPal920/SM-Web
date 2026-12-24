@@ -16,13 +16,13 @@ export const categories = [
 
 export const products = [
     {
-        slug: "rods-bar-wire",
-        name: "Rods, Bar & Wire",
+        slug: "rods-bar",
+        name: "Rods & Bar",
         category: "long",
         categoryLabel: "Long Products",
         image: "/images/products/rod-bar.jpg",
         shortDescription:
-            "Stainless steel round bars, rods and wire for machining, fasteners and fabrication.",
+            "Stainless steel round bars, hex bars and rods for machining, fasteners and fabrication.",
         overview:
             "SM Metal Impex supplies rods, bars and wire in stainless steel and other industrial metals — in round bars, hex bars, rods and coils. Products are manufactured in-house and tested through our quality management system.",
         specifications: [

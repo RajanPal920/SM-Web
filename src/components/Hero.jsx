@@ -81,7 +81,7 @@ export default function Hero() {
     return (
         <section
             id="home"
-            className="relative w-full overflow-hidden bg-brand-dark min-h-[560px] md:min-h-[600px] lg:min-h-[650px]"
+            className="relative w-full overflow-hidden bg-brand-dark min-h-[560px] md:min-h-[600px] lg:min-h-[670px]"
             onMouseEnter={() => setPaused(true)}
             onMouseLeave={() => setPaused(false)}
             aria-roledescription="carousel"
@@ -102,8 +102,6 @@ export default function Hero() {
                         className={`h-full w-full object-cover object-center ${i === index ? "animate-kenburns" : ""
                             }`}
                     />
-                    <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/75 via-brand-dark/25 to-transparent" />
-                    <div className="absolute inset-0 bg-gradient-to-r from-brand-dark/55 via-transparent to-transparent" />
                 </div>
             ))}
 
@@ -119,7 +117,10 @@ export default function Hero() {
 
             <div className="relative z-10 flex h-full min-h-[inherit] items-center">
                 <div className="mx-auto w-full max-w-[1500px] px-5 pb-24 pt-16 sm:px-8 sm:pb-28 sm:pt-20 lg:px-10 lg:pb-28 lg:pt-20">
-                    <div key={index} className="max-w-2xl animate-heroText">
+                    <div
+                        key={index}
+                        className="max-w-2xl animate-heroText rounded-2xl border border-white/10 bg-black/15 p-6 shadow-2xl backdrop-blur-m sm:p-8 lg:p-10"
+                    >
                         <div className="mb-4 flex items-center gap-3">
                             <span className="block h-[2px] w-6 bg-brand-red" />
                             <span className="text-[11px] font-bold uppercase tracking-[0.22em] text-white/80 sm:text-xs">
@@ -127,8 +128,15 @@ export default function Hero() {
                             </span>
                         </div>
 
-                        <h1 className="whitespace-pre-line font-display text-3xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-4xl lg:text-5xl xl:text-6xl">
-                            {current.title}
+                        <h1 className="font-display text-3xl font-extrabold leading-[1.08] tracking-tight text-white sm:text-4xl lg:text-5xl xl:text-6xl">
+                            {current.title.split("\n").map((line, idx) => (
+                                <span
+                                    key={idx}
+                                    className={`block ${idx === 1 ? "text-red-600" : "text-white"}`}
+                                >
+                                    {line}
+                                </span>
+                            ))}
                         </h1>
 
                         <p className="mt-4 max-w-xl text-sm leading-relaxed text-white/85 sm:text-base lg:text-lg">

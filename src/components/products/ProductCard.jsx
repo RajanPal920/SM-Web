@@ -1,42 +1,49 @@
 import { Link } from "react-router-dom";
-import { ArrowRight } from "lucide-react";
+import { ArrowRight, ImageOff } from "lucide-react";
 
-export default function ProductCard({ product, index }) {
+export default function ProductCard({ product }) {
     return (
-        <article className="group flex flex-col overflow-hidden rounded-xl border border-black/5 bg-white shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:border-brand-red/30 hover:shadow-xl animate-industryFade motion-reduce:animate-none">
+        <article className="group relative flex flex-col overflow-hidden rounded-xl border border-[#C41620] bg-[#C41620] shadow-md transition-all duration-300 hover:-translate-y-1 hover:shadow-xl">
             {/* Image */}
-            <div className="relative h-48 overflow-hidden sm:h-52">
-                <img
-                    src={product.image}
-                    alt={product.name}
-                    loading="lazy"
-                    className="h-full w-full object-cover transition-transform duration-700 ease-out group-hover:scale-110"
-                />
-                <div className="absolute inset-0 bg-gradient-to-t from-brand-dark/45 via-transparent to-transparent" />
-                <span className="absolute left-4 top-4 rounded-full bg-white/95 px-3 py-1 text-[10px] font-bold uppercase tracking-[0.12em] text-brand-red shadow-sm">
+            <div className="relative aspect-[4/3] w-full overflow-hidden bg-[#F5F5F5]">
+                {product.image ? (
+                    <img
+                        src={product.image}
+                        alt={product.name}
+                        loading="lazy"
+                        className="h-full w-full object-cover transition-transform duration-500 ease-out group-hover:scale-105"
+                    />
+                ) : (
+                    <div className="flex h-full w-full flex-col items-center justify-center gap-2 text-[#222222]/40">
+                        <ImageOff className="h-8 w-8" />
+                        <span className="text-xs font-semibold uppercase tracking-wider">
+                            Image Coming Soon
+                        </span>
+                    </div>
+                )}
+            </div>
+
+            {/* Content on Brand Red */}
+            <div className="flex flex-1 flex-col p-5 text-white">
+                <span className="inline-block w-fit rounded bg-[#222222] px-2.5 py-0.5 text-[10px] font-bold uppercase tracking-wider text-white">
                     {product.categoryLabel}
                 </span>
-            </div>
-
-            {/* Content */}
-            <div className="flex flex-1 flex-col p-6">
-                <h3 className="font-display text-xl font-extrabold tracking-tight text-brand-dark">
+                <h3 className="mt-2.5 font-display text-lg font-extrabold tracking-tight text-white">
                     {product.name}
                 </h3>
-                <p className="mt-2 flex-1 text-[15px] leading-relaxed text-brand-dark/65">
+                <p className="mt-2 flex-1 text-sm leading-relaxed text-white/90">
                     {product.shortDescription}
                 </p>
-                <Link
-                    to={`/products/${product.slug}`}
-                    className="mt-5 inline-flex items-center gap-2 text-sm font-bold uppercase tracking-wider text-brand-red no-underline transition-all duration-300 hover:gap-3"
-                >
-                    View Details
-                    <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
-                </Link>
+                <div className="mt-4 border-t border-white/20 pt-3.5">
+                    <Link
+                        to={`/products/${product.slug}`}
+                        className="inline-flex items-center gap-2 text-sm font-bold text-white no-underline transition-opacity hover:opacity-85"
+                    >
+                        Explore Materials
+                        <ArrowRight className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-1" />
+                    </Link>
+                </div>
             </div>
-
-            {/* Red top accent on hover */}
-            <span className="absolute left-0 top-0 h-[3px] w-0 bg-brand-red transition-all duration-500 group-hover:w-full" />
         </article>
     );
 }
